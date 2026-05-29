@@ -1,0 +1,9 @@
+.DS_Store
+*.o
+*.out
+*.exe
+*.a
+*.dSYM/
+build/
+library_management
+scratch/
