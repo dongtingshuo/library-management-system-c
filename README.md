@@ -21,11 +21,14 @@ make
 ./library_management
 ```
 
-Or compile directly with gcc / 或直接使用 gcc：
+Or use CMake with strict warnings and sanitizers / 或使用带严格警告与
+sanitizer 的 CMake：
 
 ```bash
-gcc -Wall -Wextra -std=c11 -o library_management src/library_management.c
-./library_management
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Debug -DLIBRARY_ENABLE_SANITIZERS=ON
+cmake --build build --parallel
+ctest --test-dir build --output-on-failure
+./build/library_management
 ```
 
 ## Default Login / 默认登录信息
@@ -41,11 +44,23 @@ gcc -Wall -Wextra -std=c11 -o library_management src/library_management.c
 
 ```text
 .
+├── include/
+│   └── library.h
 ├── src/
-│   └── library_management.c
+│   ├── library.c
+│   └── main.c
+├── tests/
+│   └── test_library.c
+├── CMakeLists.txt
+├── Makefile
 └── README.md
 ```
 
 ## License / 许可
 
-MIT License
+MIT License. See [LICENSE](LICENSE). / MIT License，详见 [LICENSE](LICENSE)。
+
+## Contributing and security / 贡献与安全
+
+- [Contributing guide / 贡献指南](CONTRIBUTING.md)
+- [Security policy / 安全策略](SECURITY.md)

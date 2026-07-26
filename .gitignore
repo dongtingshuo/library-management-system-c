@@ -5,5 +5,7 @@
 *.a
 *.dSYM/
 build/
+build*/
 library_management
+library_tests
 scratch/
