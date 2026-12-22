@@ -4,14 +4,14 @@ English | 中文
 
 ## Overview / 项目简介
 
-**EN**: A console-based library borrowing management system written in C. It supports administrator and reader roles, covering book management, reader management, borrowing, returning, and query workflows.
+**EN**: A console-based library borrowing management system written in C. It supports administrator and reader roles, covering book and reader management, listing available books, and borrowing and returning workflows.
 
-**中文**：一个基于控制台的图书借阅管理系统，支持管理员与读者两种角色，覆盖图书/读者信息管理、借阅与归还流程及查询功能。
+**中文**：一个基于控制台的图书借阅管理系统，支持管理员与读者两种角色，覆盖图书/读者信息管理、图书列表、借阅与归还流程。
 
 ## Features / 功能概览
 
-- Administrator: book management, reader management, book search, borrowing and return records. / 管理员：图书信息管理、读者信息管理、书籍查询、借阅/还书信息查询。
-- Reader: registration, book search, borrow books, return books, and change password. / 读者：注册、图书查询、借书、还书、修改密码。
+- Administrator: list, add, or remove books; list, register, or remove readers; view each reader’s currently borrowed book. / 管理员：查看、新增或删除图书；查看、注册或删除读者；查看读者当前借阅的图书。
+- Reader: registration, list books, borrow and return books, and change password. / 读者：注册、查看图书列表、借书、还书、修改密码。
 - Menu-driven console interaction suitable for C coursework or practice. / 菜单式控制台交互，适合作为 C 语言课程设计或练习项目。
 
 ## Build & Run / 构建与运行
@@ -37,8 +37,8 @@ ctest --test-dir build --output-on-failure
 
 ## Notes / 说明
 
-- Data is stored in memory only and will be lost after the program exits. / 数据仅保存在内存中，程序退出后不会持久化。
-- The default maximum borrow count is 1 book and the maximum borrowing period is 15 days; both can be changed in source macros. / 默认最大借阅数量为 1 本、最长借阅天数为 15 天，可在源码宏定义中修改。
+- Data is stored in memory only and will be lost after the program exits. The system does not maintain a historical borrowing or return log. / 数据仅保存在内存中，程序退出后不会持久化；不保存历史借阅或还书记录。
+- A reader may borrow one book at a time. Returns calculate an overdue fee using the entered elapsed days, with a 15-day grace period and a daily fee of 0.10; these values are defined in source macros. / 每位读者同时只能借 1 本书；归还时根据输入的已借天数计算逾期费用，15 天内不收费，超期每天收取 0.10，相关数值由源码宏定义。
 
 ## Project Structure / 目录结构
 
