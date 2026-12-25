@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "values": {
+    "title": "Library Management System in C / 图书借阅管理系统（C）",
+    "summary_en": "A console-based library borrowing management system written in C. It supports administrator and reader roles, covering book and reader management, listing available books, and borrowing and returning workflows.",
+    "summary_zh": "一个基于控制台的图书借阅管理系统，支持管理员与读者两种角色，覆盖图书/读者信息管理、图书列表、借阅与归还流程。"
+  },
+  "outputs": [
+    {
+      "template": "docs/readme-templates/github.README.md.in",
+      "output": "README.md"
+    }
+  ]
+}

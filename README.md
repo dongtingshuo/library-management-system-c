@@ -1,5 +1,10 @@
 # Library Management System in C / 图书借阅管理系统（C）
 
+[![CI](https://github.com/dongtingshuo/library-management-system-c/actions/workflows/ci.yml/badge.svg)](https://github.com/dongtingshuo/library-management-system-c/actions/workflows/ci.yml)
+[![Docs](https://github.com/dongtingshuo/library-management-system-c/actions/workflows/docs.yml/badge.svg)](https://github.com/dongtingshuo/library-management-system-c/actions/workflows/docs.yml)
+[![Language: C11](https://img.shields.io/badge/language-C11-315b4a.svg)](CMakeLists.txt)
+[![License: MIT](https://img.shields.io/badge/license-MIT-315b4a.svg)](LICENSE)
+
 English | 中文
 
 ## Overview / 项目简介
@@ -64,3 +69,5 @@ MIT License. See [LICENSE](LICENSE). / MIT License，详见 [LICENSE](LICENSE)�
 
 - [Contributing guide / 贡献指南](CONTRIBUTING.md)
 - [Security policy / 安全策略](SECURITY.md)
+
+[Documentation source / 文档统一来源](docs/DOCUMENTATION_SOURCE.md)
